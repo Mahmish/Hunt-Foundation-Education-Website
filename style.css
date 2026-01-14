@@ -1,0 +1,2387 @@
+body, html {
+    overflow-x: hidden;
+}
+/* header */
+header{
+    padding: 10px;
+}
+.logo h2{
+    text-transform: uppercase;
+    font-family: "Oswald", sans-serif;
+    font-size: 34px;
+    color: #307b74;
+    margin-bottom: 0;
+}
+.logo h2 span{
+    color: #ff9d01;
+}
+.menu ul{
+    display: flex;
+    list-style: none;
+    text-transform: uppercase;
+    justify-content: space-around;
+    margin-bottom: 0;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    padding-left: 0;
+}
+.menu ul li a{
+    color: #307b74;
+    text-decoration: none;
+}
+.donate-btn button{
+    font-family: "oswald", sans-serif;
+    font-size: 30.73px;
+    text-transform: uppercase;
+    background-color: #ff9d01;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 5px 30px;
+}
+.navbar{
+    display: none;
+}
+
+/* banner */
+.banner{
+    position: relative;
+    /* height: 100vh; */
+}
+.banner-text{
+    padding-top: 20%;
+}
+.banner-text h1{
+    text-transform: uppercase;
+    font-size: 77.70px;
+    font-family: "oswald", sans-serif;
+}
+.banner-text h1 span{
+    color: #307b74;
+}
+.banner-text h1 span small{
+    color: #ff9d01;
+}
+.banner-text p{
+    font-size: 18px;
+    font-family: "poppins", sans-serif;
+    padding: 10px 0;
+    color: #878787;
+    margin-right: 24%;
+}
+
+.banner-img:before{
+    content: "";
+    position: absolute;
+    height: 27%;
+    width: 23%;
+    background-color: #307b74;
+    right: 10%;
+    top: 13%;
+    border-radius: 30px;
+    z-index: -1;
+}
+.banner:before{
+    content: "";
+    position: absolute;
+    height: 27%;
+    width: 38%;
+    background-color: #307b74;
+    right: 10%;
+    bottom: 0;
+    border-radius: 30px;
+    z-index: -1;
+}
+.banner:after{
+    content: "";
+    position: absolute;
+    height: 27%;
+    width: 38%;
+    background-color:#ff9d01;
+    right: 10%;
+    bottom: 30%;
+    border-radius: 30px;
+    z-index: -1;
+}
+.chat{
+    display: flex;
+    position: absolute;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 10%;
+    width: 17%;
+    background-color: #ffffff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    right: 30px;
+    bottom: -30px;
+    border-radius: 35px;
+    z-index: 0;
+}
+.chat-img{
+    padding: 5%;
+    background-color: #307b74;
+    border-radius: 50%
+}
+.chat-img{
+    background-color: #307b74;
+    height: 55px;
+    width: 60px;
+}
+.chat h4{
+    font-size: 34px;
+    font-family: "oswald", sans-serif;
+    margin-bottom: 0;
+    color: #307b74;
+}
+/* education spreading container */
+.education{
+    display: flex;
+    align-items: center;
+}
+.education-img img{
+    border-radius: 25px;
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+}
+.education-content h4{
+    font-size: 29.49px;
+    font-family: "oswald", sans-serif;
+    text-transform: uppercase;
+    color: #307b74;
+    width: 50%;
+}
+.education-content p{
+    font-size: 16px;
+    color: #878787;
+    margin-bottom: 0;
+    margin-right: 16%;
+}
+.education-content a{
+    font-size: 14px;
+    font-family: "poppins", sans-serif;
+    color: #ff9d01;
+}
+
+/* scholarship */
+.scholarship{
+    padding: 100px 0;
+    margin-top: 15%;
+}
+.opportunity {
+    background-color: #307b74;
+    display: flex;
+    border-radius: 30px;
+    height: 380px;
+
+}
+.opportunity-content-img{
+    background-color: #ff9d01;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    width: 100px;
+}
+.opportunity-content{
+    padding: 10% 0 0 10%;
+    color: white;
+    height: 380px;
+    /* width: 100%; */
+}
+.opportunity-content h6{
+    font-size: 26.68px;
+    font-family: "poppins", sans-serif;
+    width: 80%;
+    padding: 20px 0;
+
+}
+.opportunity-content p{
+    font-size: 16px;
+    font-family: "poppins", sans-serif;
+}
+.opportunity-content-img img{
+    height: 65px;
+    width: 100%;
+    object-fit: contain;
+}
+.opportunity-content:hover{
+    padding: 10%;
+    border-radius: 20px;
+    margin-top: -23%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    background-color: white;
+    color: #307b74;
+    height: 380px;
+}
+.arrow a{
+    text-decoration: none;
+    color: white;
+    background-color: #ff9d01;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+
+/* about us  */
+.about-us{
+    padding: 100px 0;
+}
+.about-img1 img{
+    background-position: center;
+    background-size: cover;
+    width: 50%;
+    height: 182px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+.about-img2 img{
+    background-position: center;
+    background-size: cover;
+    width: 69%;
+    height: 182px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+.about-img3 img{
+    background-position: center;
+    background-size: cover;
+    width: 87%;
+    height: 182px;
+    border-radius: 20px;
+}
+.about-us-content h3{
+    font-size: 77.07px;
+    font-family: "oswald", sans-serif;
+    text-transform: uppercase;
+}
+.about-us-content p{
+    font-size: 18px;
+    font-family: "poppins", sans-serif;
+    color: #878787;
+}
+.about-us-content h4{
+    position: relative;
+    font-size: 48px;
+    font-family: "oswald", sans-serif;
+    text-transform: uppercase;
+    color: #ff9d01;
+    padding: 50px 0;
+}
+.about-us-content h4:before{
+    content: "";
+    position: absolute;
+    height: 70px;
+    width: 150%;
+    bottom: 25%;
+    right: -5%;
+    border: 2px solid #307b74;
+    border-radius: 50px;
+    z-index: -1;
+}
+.about-us-btn a{
+    text-decoration: none;
+    color: white;
+    background-color: #307b74;
+    padding: 10px 30px;
+    font-size: 22px;
+    font-family: "oswald", sans-serif;
+    border-radius: 30px;
+}
+.about-us p{
+    font-size: 18px;
+    font-family: "poppins", sans-serif;
+    color: #878787;
+}
+/* offers */
+.offers{
+    background-color: #d6e5e3;
+    padding: 50px 0 100px 0;
+    margin-bottom: 100px;
+}
+.offers h2{
+    font-size: 55.57px;
+    font-family: "oswald", sans-serif;
+    text-transform: uppercase;
+    width: 102%;
+}
+.offers h2 span{
+    color: #307b74;
+}
+.offers h2 span small{
+    color: #ff9d01;
+}
+.card{
+    background-color: #ff9d01;
+    border-radius: 30px;
+    width: 95%;
+    border: none;
+}
+.card img{
+    width: 50%;
+    height: 350px;
+    margin-top: 40px;
+}
+.card-text{
+    font-size: 13px;
+    margin-left: 37%;
+    padding: 10px 0;
+}
+.card-title{
+    font-size: 39.66px;
+    text-transform: uppercase;
+    margin-top: 20%;
+}
+.card2{
+    background-color: #307b74;
+    /* margin: 50px 0; */
+    border-radius: 30px;
+    display: flex;
+    width: 95%;
+    position: relative;
+}
+.card2 img{
+    width: 50%;
+    height: 350px;
+    margin-top: 40px;
+    margin-left: -55px;
+}
+.card-img-overlay2{
+    padding-right: 5%;
+    position: absolute;
+}
+.card-text2{
+    font-size: 13px;
+    margin-left: 30%;
+    padding: 10px 0;
+}
+.card-title2{
+    font-size: 39.66px;
+    text-transform: uppercase;
+    margin-top: 20%;
+}
+.arrow img{
+    position: absolute;
+    color: white;
+    border: 5px solid white;
+    background-color: #ff9d01;
+    border-radius: 50%;
+    padding: 20px;
+    top: -55px;
+    right: -15px;
+    font-size: 40px;
+    height: 80px;
+    width: 80px;
+}
+.arrow2 img
+{
+    position: absolute;
+    color: white;
+    border: 5px solid white;
+    background-color: #ff9d01;
+    border-radius: 50%;
+    padding: 20px;
+    top: -55px;
+    right: -15px;
+    font-size: 40px;
+    height: 80px;
+    width: 80px;
+    
+}
+
+/* support */
+.support{
+    padding: 100px 0;
+    position: relative;
+}
+.support-content {
+    padding: 40px 0 0 40px;
+    position: relative;
+    background-color: #307b74;
+    border-radius: 30px;
+    height: 500px;
+}
+.support-text{
+    width: 50%;
+}
+.support-content h2{
+    font-size: 68.63px;
+    font-family: "oswald", sans-serif;
+    width: 78%;
+    
+}
+.support-content p{
+    font-size: 15.56px;
+    font-family: "poppins", sans-serif;
+    width: 88%;
+}
+.support-content .support-img {
+    position: absolute;
+    object-fit: cover;
+    bottom: 0;
+    right: 0;
+    width: 40%;
+}
+
+.support-content .support-img > img {
+    width: 100%;
+    object-fit: contain;
+}
+.donate-btn a{
+    text-decoration: none;
+    color: white;
+    background-color: #ff9d01;
+    padding: 10px 55px;
+    font-size: 22px;
+    font-family: "oswald", sans-serif;
+    border-radius: 30px;
+}
+.dollar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0;
+    font-size: 21.96px;
+    font-family: "oswald", sans-serif;
+
+}
+.wrapper {
+
+  display: flex;
+  flex-direction: column;
+
+}
+
+.content {
+  width: 100%;
+  flex-direction: column;
+
+}
+
+.range {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+/* range 3 */
+.range-slider {
+  flex: 1;
+ }
+
+.range-input {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 8px;
+  background: linear-gradient(to right, #ff9800 0%, #ff9800 0%, #ddd 0%, #ddd 100%);
+  border-radius: 10px;
+  outline: none;
+  cursor: pointer;
+}
+
+.range-input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 22px;
+  width: 22px;
+  background: #ff9800;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  box-shadow: 0 0 5px rgba(0,0,0,0.3);
+  margin-top: -7px;
+}
+
+
+.sliderticks {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 10px;
+}
+
+.sliderticks span {
+  line-height: 40px;
+  font-weight: bold;
+}
+.range-input{
+    width: 100%;
+}
+
+/* volunteer */
+.volunteer{
+    padding: 150px 0 0 0;
+    /* position: relative; */
+}
+.volunteer-text{
+    width: 50%;
+    margin-left: 45%;
+
+}
+.volunteer-content{
+    padding: 40px 0 0 40px;
+    position: relative;
+    background-color: #307b74;
+    border-radius: 30px;
+    height: 500px;
+}
+.volunteer-content .volunteer-img{
+    position: absolute;
+    left: 25px;
+    bottom: 0;
+    width: 40%;
+}
+.volunteer-content .volunteer-img >img{
+    width: 100%;
+    height: 613px; 
+    object-fit: contain;
+
+}
+
+.volunteer-content h2{
+    font-size: 68.63px;
+    font-family: "oswald", sans-serif;
+    width: 95%;
+    margin-bottom: 0;
+}
+.volunteer-content p{
+    font-size: 15.56px;
+    font-family: "poppins", sans-serif;
+    width: 88%;
+    padding: 20px 0;
+    margin: 0;
+}
+.sign-btn a{
+    text-decoration: none;
+    color: white;
+    background-color: #ff9d01;
+    padding: 10px 55px;
+    font-size: 22px;
+    font-family: "oswald", sans-serif;
+    border-radius: 30px;
+}
+
+/* client views  */
+.views{
+    padding: 100px 0;
+}
+.views h2{
+    font-size: 77.07px;
+    font-family: "oswald", sans-serif;
+    text-transform: uppercase;
+}
+.client-view-box{
+    border: 1px solid #878787;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    padding: 30px;
+    margin-right: 20px;
+
+}
+
+.client-img img{
+    width: 175px;
+    height: 155px;
+    border-radius: 50%;
+    margin-right: 10px;
+    margin-top: 10px;
+    object-fit: cover;
+}
+.comments p{
+    font-size: 18.39px;
+    font-style: italic;
+
+}
+.comments h5{
+    font-size: 25.68px;
+    margin-bottom: 0;
+}
+.client-view-box:hover{
+    border-radius: 30px;
+    display: flex;
+    padding: 30px;
+    background-color: #ff9d01;
+    color: white;
+}
+
+.client-img2 img{
+    width: 175px;
+    height: 155px;
+    border-radius: 50%;
+    margin-right: 10px;
+    margin-top: 10px;
+    object-fit: cover;
+}
+.comments2 p{
+    font-size: 18.39px;
+    font-style: italic;
+
+}
+.comments2 h5{
+    font-size: 25.68px;
+    margin-bottom: 0;
+}
+.comments2 h5{
+    font-size: 25.68px;
+}
+
+
+/* organozation  */
+.organization{
+    padding: 100px 0;
+}
+.yesterday-content p{
+    font-size: 16px;
+    font-family: "poppins", sans-serif;
+    color: #878787;
+}
+.yesterday-content h3{
+    font-size: 37.75px;
+    text-transform: uppercase;
+    font-family: "oswald", sans-serif;
+    padding: 40px 0;
+}
+.yesterday-btn a{
+    text-transform: uppercase;
+    text-decoration: none;
+    color: white;
+    background-color: #307b74;
+    padding: 10px 55px;
+    font-size: 22px;
+    font-family: "oswald", sans-serif;
+    border-radius: 30px;
+}
+.yesterday-image{
+    position: relative;
+}
+.yesterday-img1 img{
+    position: absolute;
+    width: 100%;
+}
+.yesterday-img2 img{
+    position: absolute;
+    width: 100%;
+}
+
+/* events  */
+.events{
+    background-color: #d6e5e3;
+    padding: 50px 0;
+    margin-bottom: 100px;
+}
+.event-image {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.event-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* transition: transform 0.4s ease; */
+}
+.event-content{
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.8);
+  color: white;
+  background: #307b74;
+  padding: 12px 10px;
+  border-radius: 8px;
+  opacity: 0;
+  transition: all 0.4s ease;
+}
+ .event-content img{
+    height: 108px;
+    border-radius: 20px;
+ }
+ .event-content span{
+    background-color: white;
+    padding: 5px;
+    border-radius: 20px;
+    color: black;
+    font-size: 16px;
+ }
+
+.event-image:hover .event-content {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+.event-image2 span{
+    background-color: white;
+    color: #307b74;
+    padding: 5px 15px;
+    border-radius: 30px;
+    font-size: 12px;
+    text-transform: uppercase;
+    font-family: "oswald", sans-serif;
+
+}
+.event-content h4{
+    padding: 15px 0;
+    font-size: 18px;
+    text-transform: uppercase;
+    font-family: "oswald", sans-serif;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+.event-content p{
+    text-transform: capitalize;
+    margin-bottom: 0;
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+.event-content2 h3{
+    font-size: 29.23px;
+    font-family: "oswald", sans-serif;
+    padding: 10px 0 0 0;
+    color: #307b74;
+    text-transform: uppercase;
+    width: 70%;
+    margin-bottom: 0;
+    padding-top: 0;
+}
+.event-content2 p{
+    font-size: 16px;
+    font-family: "oswald", sans-serif;
+    padding: 10px 0;
+    color: #878787;
+    width: 70%;
+}
+
+/* footer  */
+.footer{
+    background-color: #307b74;
+    padding: 50px 0;
+}
+.hunt-col h3{
+    font-size: 47.23px;
+    font-family: "oswald", sans-serif;
+    text-transform: uppercase;
+}
+.hunt-col h4{
+    font-size: 28.4px;
+    font-family: "oswald", sans-serif;
+    text-transform: uppercase;
+    color: #ff9d01;
+}
+.hunt-col ul{
+    padding: 10px 0;
+}
+.hunt-col ul li{
+    list-style: none;
+    padding: 5px 0;
+}
+.hunt-col ul li a{
+    text-decoration: none;
+    color: white;
+}
+.hunt-col ul li i{
+    margin-right: 15px;
+}
+.hunt-col p{
+    font-size: 16px;
+    font-family: "poppins", sans-serif;
+    margin-right: 10%;
+    padding: 30px 0;
+}
+.hunt-form h3{
+    font-size: 53.19px;
+    font-family: "oswald", sans-serif;
+    text-transform: uppercase;
+    width: 75%;
+}
+.social-links i{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 10px 20px;
+    font-size: 20px;
+    background-color: #878787;
+    border-radius: 50%;
+    margin-right: 16px;
+}
+.social-links i:hover{
+    background-color: #ff9d01;
+}
+.social-links a{
+    text-decoration: none;
+    color: white;
+}
+.form-control{
+    border-radius: 20px;
+    padding: 10px 20px;
+    border: 1px solid #d6e5e3;
+    background-color: transparent;
+}
+.hunt-form input::placeholder{
+    font-size: 16px;
+    font-family: "poppins", sans-serif;
+    color: white;
+}
+.hunt-form textarea::placeholder{
+    font-size: 16px;
+    font-family: "poppins", sans-serif;
+    color: white;
+}
+ .sent-btn img{
+    background-color: white;
+    padding: 15px;
+    border-radius: 50%;
+ }
+ button.sent-btn {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    text-align: center;
+    align-items: center;
+    border: 1px solid #d6e5e3;
+    background-color: #ff9d01;
+    border-radius: 50px;
+    width: 200px;
+    height: 55px;
+    text-transform: uppercase;
+    
+}
+button.sent-btn h6{
+    margin-left: 60px;
+    font-size: 16px;
+    font-weight: bold;
+}
+ .footer-bottom{
+    background-color: #307b74;
+    color: white;
+    padding: 5px 0;
+    border-top: 1px solid #d6e5e3;
+ 
+ }
+
+
+                                                /* about us poage  */
+.banner2{
+    background-image: url(./images/bg-image.png);
+    height: 100vh;
+    width: 100%;
+    margin-top: 40px;
+    background-size: cover;
+}
+.banner2 h2{
+    text-transform: uppercase;
+    font-size: 77.70px;
+    font-family: "oswald", sans-serif;
+    color: #307b74;
+    padding-top: 20%;
+    margin-bottom: 0;
+}
+
+
+                                    /* contact page  */
+                                    
+.footer2{
+    background-color: #307b74;
+    padding: 100px 0;
+    color: #307b74;
+}
+.hunt-col2 h3{
+    font-size: 47.23px;
+    font-family: "oswald", sans-serif;
+    text-transform: uppercase;
+}
+.hunt-col2 h4{
+    font-size: 28.4px;
+    font-family: "oswald", sans-serif;
+    text-transform: uppercase;
+    color: #307b74;
+}
+.hunt-col2 ul{
+    padding: 10px 0;
+}
+.hunt-col2 ul li{
+    list-style: none;
+    padding: 5px 0;
+}
+.hunt-col2 ul li a{
+    text-decoration: none;
+    color: #307b74;
+}
+.hunt-col2 ul li i{
+    margin-right: 15px;
+}
+.hunt-col2 p{
+    font-size: 16px;
+    font-family: "poppins", sans-serif;
+    margin-right: 10%;
+    padding: 30px 0;
+}
+.hunt-form2 h3{
+    font-size: 53.19px;
+    font-family: "oswald", sans-serif;
+    text-transform: uppercase;
+    width: 75%;
+}
+.hunt-form2 input::placeholder{
+    font-size: 16px;
+    font-family: "poppins", sans-serif;
+    color: #307b74;
+}
+.hunt-form2 textarea::placeholder{
+    font-size: 16px;
+    font-family: "poppins", sans-serif;
+    color: #307b74;
+}
+ .footer-bottom2{
+    background-color: #307b74;
+    color: white;
+    padding: 5px 0;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px; 
+ }
+
+
+                                                    /* blog  */
+
+.blog-img img{
+    width: 100%;
+    height: 328px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+.blog-content {
+    width: 95%;
+    margin: -13% auto 100px auto;
+    background-color: white;
+    border-radius: 20px;
+    position: relative;
+    padding: 10px 20px;
+}
+.latest-blog{
+    padding: 100px 0 100px 0;
+}
+.latest-blog a{
+    text-decoration: none;
+    color: black;
+}
+.latest-blog h2{
+    font-size: 77.07px;
+    font-family: "oswald", sans-serif;
+    text-transform: uppercase;
+}
+.blog-content p{
+    font-size: 20.28px;
+    font-family: "poppins", sans-serif;
+}
+.blog-content span{
+    font-size: 16.08px;
+    font-family: "poppins", sans-serif;
+    color: #878787;
+    padding: 5px;
+}
+.blog-client{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.blog-client h6{
+    font-size: 16.08px;
+    font-family: "poppins", sans-serif;
+    margin-bottom: 0;
+}
+.blog-client img{
+    border-radius: 50%;
+}
+
+/* resourses page  */
+.Resourses{
+    padding: 100px 0;
+}
+.resourse-img img{
+    width: 100%;
+    height: 388px;
+    border-radius: 20px;
+}
+.resourse-content p{
+    font-size: 28.71px;
+    font-family: "poppins", sans-serif;
+    color: #307b74;
+    padding: 20px 0;
+}
+.Resourses h3 {
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* volunteer  */
+.volunteer-content2{
+    padding-bottom: 40px;
+}
+.volunteer-content2 img{
+    width: 100%;
+    height: 319px;
+    object-fit: cover;
+}
+.volunteer-content2 h3{
+    font-size: 21.77px;
+    font-family: "oswald", sans-serif;
+
+}
+.volunteer-content2 p{
+    font-size: 17.41px;
+    font-family: "oswald", sans-serif;
+
+}
+
+/* blog details  */
+.bog-detail{
+    padding: 100px 0;
+}
+.blog-detail-image img{
+    width: 100%;
+    height: 430.46px;
+    margin: 0 auto 0 auto;
+    object-fit: cover;
+}
+.blog-client2 img{
+    width: 35px;
+    height: 36px;
+    margin: 0;
+}
+.blog-client2 span{
+    color: #878787;
+}
+.blog-client2{
+    display: flex;
+    justify-content: space-between;
+    margin: -50px 40px 0 40px;
+    background-color: #ffffff;
+    padding: 30px 30px;
+    border-radius: 10px;
+}
+.blog-client-content h2{
+    font-size: 34.42px;
+    font-family: "poppins", sans-serif;
+}
+.blog-client-content p{
+    font-size: 17px;
+    font-family: "poppins", sans-serif;
+    padding: 10px 0;
+    color: #878787;
+}
+.blog-client-content{
+    padding: 10px 5%;
+}
+.blog-client2 img{
+    border-radius: 50%;
+}
+
+
+/* event details  */
+.events-desc h3{
+    font-size: 54.15px;
+    font-family: "oswald", sans-serif;
+}
+.events-desc p{
+    font-size: 17.07px;
+    font-family: "poppins", sans-serif;
+    padding: 10px 0;
+    color: #878787;
+}
+.event-gallery-image img{
+    width: 100%;
+    border-radius: 20px;
+    
+}
+.event-gallery-title h3{
+    font-size: 54.15px;
+    font-family: "oswald", sans-serif;
+}
+.event-detail{
+    position: absolute;
+    margin-top: -30px;
+}
+.event-detail h3{
+    background-color: #307b74;
+    color: white;
+    font-size: 48.32px;
+    font-family: "poppins", sans-serif;
+    padding: 10px 80px 5px 10px;
+}
+.event-detail p span{
+    font-weight: bold;
+}
+
+/* student/ parent  */
+.sponsorship{
+    padding: 100px 0;
+}
+.sponsorship h3{
+    font-size: 77.07px;
+    font-family: "oswald", sans-serif;
+    text-transform: uppercase;
+    color: #307b74;
+}
+.apply-btn{
+    border: 1px solid #d6e5e3;
+    background-color: #ff9d01;
+    border-radius: 20px;
+    text-transform: uppercase;
+    font-size: 16px;
+    font-weight: bold;
+}
+.sponsorship form button{
+    padding: 10px 30px;
+}
+.sponsorship form label {
+    font-weight: bold;
+    margin-right: 40px;
+}
+.form-group textarea{
+        border: 2px solid #d6e5e3;
+}
+.sponsorship h4{
+    font-size: 27px;
+    font-family: "poppins", sans-serif;
+    padding: 10px 0;
+    font-weight: bold;
+}
+.sponsorship .container{
+    width: 80%;
+    padding:  0 auto;
+}
+ .offer-h{
+        display: flex;
+        justify-content: space-between;
+    }
+
+
+
+@media (min-width: 0) and (max-width: 540px) {  
+    /* header */
+    .navbar{
+        display: block;
+    }
+    header{
+        display: none;
+    }
+    /* banner  */
+    .banner-text h1 {
+    font-size: 30.7px;
+    }
+    .banner-text p {
+    font-size: 14px;
+    margin-right: 3%;
+    }
+    .education-img img {
+    border-radius: 25px;
+    width: 150px;
+    height: 175px;
+    object-fit: cover;
+    }
+    .education-content{
+        margin-top: 0 !important;
+    }
+    .education-content h4 {
+    font-size: 15.49px;
+    }
+    .education-content p{
+    font-size: 12px;
+    margin-right: 0;
+    }
+    .banner-img{
+        width: 80%;
+    }
+    .banner-img img{
+        width: 100%;
+        margin-left: 50px;
+        height: 100%;
+    }
+    .education {
+    margin-bottom: 50px;
+    }
+    .chat {
+    height: 7%;
+    width: 46%;
+    }
+    .chat-img {
+    height: 45px;
+    width: 50px;
+    }
+    .chat img{
+    margin-left: 0;
+    }
+    .chat h4 {
+    font-size: 24px;
+    font-family: "oswald", sans-serif;
+    margin-bottom: 0;
+    color: #307b74;
+    }
+    .banner:before {
+    height: 12%;
+    width: 80%;
+    right: 15%;
+    }
+    .banner:after {
+    height: 12%;
+    width: 80%;
+    right: 15%;
+    bottom: 13%;
+    }
+    .banner-img:before {
+    height: 12%;
+    width: 60%;
+    right: 15%;
+    top: 62%;
+    }
+    /* opportunity  */
+     .opportunity-content-img img {
+    height: 40px;
+    }
+    .opportunity-content h6 {
+    font-size: 12.68px;
+    width: 100%;
+    padding: 7px 0 5px 0;
+    margin-bottom: 0;
+    }
+    .opportunity-content p {
+    font-size: 8px;
+    }
+    .opportunity {
+    height: 260px;
+    }
+    .arrow a {
+    padding: 5px;
+    }
+    .opportunity-content:hover {
+    height: 260px;
+    }
+    .opportunity-content-img {
+    height: 70px;
+    width: 70px;
+    }
+    /* about  */
+    .about-us-content h3 {
+    font-size: 56.07px;
+    }
+    .about-img1 img {
+    height: 125px;
+    margin-top: 95px;
+    }
+    .about-img2 img {
+    height: 125px;
+    }
+    .about-img3 img {
+    height: 125px;
+    margin-bottom: 40px;
+    }
+    .about-us p {
+    font-size: 14px;
+    }
+    .about-us-content h4 {
+    position: relative;
+    font-size: 32px;
+    padding: 10px 0;
+    }
+    .about-us-content h4:before {
+    height: 50px;
+    width: 100%;
+    bottom: 8%;
+    right: -5%;
+    }
+    .about-us-btn a {
+    padding: 5px 20px;
+    font-size: 15px;
+    }
+        .about-us {
+    padding: 0 0 100px 0;
+    }
+    /* offer  */
+    .offer-h{
+        display: flex;
+        justify-content: space-between;
+    }
+     .scholarship {
+    margin-top: 0;
+    padding: 100px 0 0 0;
+    }
+    .offers h2 {
+    font-size: 18.57px;
+    width: 160%;
+    }
+    .card {
+    margin: 0 auto;
+    margin-bottom: 20px;
+    height: 325px;
+    display: flex;
+    justify-content: end;
+    }
+    .card img {
+    width: 38%;
+    height: 237px;
+    margin-top: 40px;
+    }
+    .card-title {
+    font-size: 20.66px;
+    margin-top: 19%;
+    }
+    .card-text {
+    margin-left: 25%;
+    }
+    
+    .card2 {
+    margin: 0 auto;
+    margin-bottom: 20px;
+    height: 325px;
+    }
+    .card-title2 {
+    font-size: 20.66px;
+    margin-top: 19%;
+    }
+    .card-text2 {
+    margin-left: 25%;
+    }
+    
+    .card2 img {
+    height: 300px;
+    margin-left: -17px;
+    }
+    .arrow2 img {
+    height: 65px;
+    width: 65px;
+    }
+    .sliderticks span {
+    font-size: 12px;
+    }
+    .donate-btn a {
+    padding: 5px 30px;
+    font-size: 15px;
+    }
+    /* .support */
+    .support-content {
+    padding: 20px 0 0 20px;
+    height: 355px;
+    }
+    .content {
+        margin-top: 0 !important;
+    }
+    .donate-btn {
+        margin-top: 0 !important;
+    }
+    .support {
+    padding: 0;
+    }
+        .support-content .support-img > img {
+    display: none;
+    }
+    .support-text {
+    width: 90%;
+    }
+    .support-content p {
+        font-size: 12.56px;
+        width: 100%;
+    }
+    .support-content h2 {
+        font-size: 30.63px;
+        margin-right: 20px;
+    }
+    .yesterday-content h3 {
+    font-size: 23.75px;
+    padding: 15px 0;
+    }
+    .yesterday-btn a {
+    padding: 10px 33px;
+    font-size: 17px;
+    }
+    .yesterday-content p {
+    font-size: 14px;
+    }
+    /* event  */
+    .events{
+        margin-top: 50%;
+        margin-bottom: 0;
+    }
+    .event-image{
+        width: 90%;
+        margin: 0 auto;
+        margin-bottom: 20px;
+    }
+    .event-content2{
+        margin: 0 20px;
+    }
+    .event-content2 p {
+    width: 100%;
+    }
+    .event-content2 h3 {
+    width: 100%;
+    }
+    /* volunteer  */
+    .volunteer{
+        padding: 0;
+    }
+    .volunteer-text {
+    width: 90%;
+    margin-left: 0;
+    }
+    .volunteer-content .volunteer-img >img {
+        display: none;
+    }
+    .volunteer-content h2 {
+        font-size: 31.63px;
+        width: 97%;
+    }
+    .volunteer-content p {
+        font-size: 12.56px;
+        padding: 15px 0;
+    }
+    .volunteer-content {
+        height: 335px;
+        margin-top: 50px;
+    }
+        .volunteer-content2 img {
+    width: 75%;
+    object-fit: cover;
+    }
+    /* client  */
+    .views h2 {
+    font-size: 42.07px;
+    }
+    .client-view-box {
+    display: block;
+    padding: 10px;
+    }
+    .client-view-box:hover{
+    display: block;
+    padding: 10px;
+    }
+    .client-img2 img {
+        width: 60px;
+        height: 60px;
+    }
+    .client-img img {
+        width: 60px;
+        height: 60px;
+    }
+    .comments p {
+    font-size: 9px;
+    margin-top: 5px;
+    margin-bottom: 0;
+    }
+    .comments h5 {
+    font-size: 14.68px;
+    margin-bottom: 0;
+    }
+    .comments h5 span{
+        font-size: 12.68px;
+    }
+    /* contact  */
+    .hunt-col{
+        margin-bottom: 50px;
+    }
+    .hunt-form h3 {
+    font-size: 30.19px;
+    width: 100%;
+    }
+    .about-us-content{
+        margin-right: 20px;
+    }
+    /* banner 2 */
+    .banner2 {
+    height: 37vh;
+    }
+    .banner2 h2 {
+
+        font-size: 55.7px;
+    }
+    /* blog  */
+    .latest-blog h2 {
+    font-size: 55.07px; 
+    }
+    /* resourse  */
+    .resourse-content p {
+    font-size: 20.71px;
+    }
+
+}
+
+/* sm  */
+@media (min-width: 576px) and (max-width: 768px) {  
+    /* header */
+        .navbar{
+        display: block;
+    }
+    header{
+        display: none;
+    }
+    /* banner */
+    .banner-text h1 {
+        font-size: 53.7px;
+    }
+    .banner-text p {
+    font-size: 16px;
+    margin-right: 3%;
+    }
+    .education-img img {
+    border-radius: 25px;
+    width: 200px;
+    height: 175px;
+    object-fit: cover;
+    }
+    .education-content{
+        margin-top: 0 !important;
+    }
+    .education-content h4 {
+        font-size: 17.49px;
+    }
+    .education-content p{
+    font-size: 16px;
+    margin-right: 0;
+    }
+    .banner-img{
+        width: 80%;
+    }
+    .banner-img img{
+        width: 100%;
+        margin-left: 50px;
+        height: 100%;
+    }
+    .education {
+    margin-bottom: 50px;
+    }
+    .chat {
+        height: 5%;
+        width: 27%;
+        right: 60px;
+    }
+    .about-us-content h4 {
+    padding: 10px 0;
+    }
+    .chat-img {
+    height: 45px;
+    width: 50px;
+    }
+    .chat img{
+    margin-left: 0;
+    }
+    .chat h4 {
+    font-size: 24px;
+    font-family: "oswald", sans-serif;
+    margin-bottom: 0;
+    color: #307b74;
+    }
+    .banner:before {
+    height: 12%;
+    width: 80%;
+    right: 15%;
+    }
+    .banner:after {
+    height: 12%;
+    width: 80%;
+    right: 15%;
+    bottom: 13%;
+    }
+    .banner-img:before {
+    height: 12%;
+    width: 60%;
+    right: 15%;
+    top: 62%;
+    }
+    /* .opportunity */
+     .opportunity-content-img img {
+    height: 40px;
+    }
+    .opportunity-content h6 {
+    font-size: 12.68px;
+    width: 100%;
+    padding: 7px 0 5px 0;
+    margin-bottom: 0;
+    }
+    .opportunity-content p {
+    font-size: 8px;
+    }
+    .opportunity {
+    height: 260px;
+    }
+    .arrow a {
+    padding: 5px;
+    }
+    .opportunity-content:hover {
+    height: 260px;
+    }
+    .opportunity-content-img {
+    height: 70px;
+    width: 70px;
+    }
+    /* about  */
+    .about-us-content h4:before {
+        width: 117%;
+        bottom: 3%;
+    }
+        .about-img1 img {
+    height: 140px;
+    }
+    .about-img2 img {
+    height: 140px;
+    }
+    .about-img3 img {
+        height: 140px;
+        margin-bottom: 50px;
+    }
+    .about-us {
+    padding: 50px 0;
+    }
+    /* offer  */
+    .offers h2 {
+    font-size: 38.57px;
+    width: 216%;
+    }
+    .card {
+    margin-bottom: 20px;
+    }
+    .card-title {
+    font-size: 31.66px;
+    }
+    .card-title2 {
+    font-size: 31.66px;
+    }
+    /* support  */
+    .support-content h2 {
+    font-size: 44.63px;
+    width: 95%;
+    }
+    .support-content p {
+    font-size: 13.56px;
+    }
+    .support-text {
+    width: 90%;
+    }
+    .support-content .support-img > img {
+    display: none;
+    }
+    /* .scholarship  */
+    .scholarship {
+    padding: 50px 0;
+    margin-top: 15%;
+    }
+    /* banner 2 */
+    .banner2 {
+    height: 37vh;
+    }
+    /* events  */
+    .events {
+        margin-top: 45%;
+    }
+    .event-image {
+    margin-bottom: 20px;
+    }
+    .event-content2 h3 {
+    width: 89%;
+    }
+    .event-content2{
+    margin-left: 10px;
+    }
+    /* volunteer  */
+    .volunteer-content .volunteer-img >img {
+    display: none;
+    }
+    .volunteer-text {
+    width: 90%;
+    margin-left: 0;
+    }
+    .volunteer-content h2 {
+    font-size: 52.63px;
+    font-family: "oswald", sans-serif;
+    width: 95%;
+    margin-bottom: 0;
+    }
+    /* client  */
+    .views h2 {
+    font-size: 42.07px;
+    }
+    .client-view-box {
+    display: block;
+    padding: 10px;
+    }
+    .client-view-box:hover{
+    display: block;
+    padding: 10px;
+    }
+    .client-img2 img {
+        width: 60px;
+        height: 60px;
+    }
+    .client-img img {
+        width: 60px;
+        height: 60px;
+    }
+    .comments p {
+    font-size: 9px;
+    margin-top: 5px;
+    margin-bottom: 0;
+    }
+    .comments h5 {
+    font-size: 14.68px;
+    margin-bottom: 0;
+    }
+    .comments h5 span{
+        font-size: 12.68px;
+    }
+    .hunt-col{
+        margin-bottom: 50px;
+    }
+    /* contact  */
+    .hunt-form h3 {
+    font-size: 32.19px;
+    }
+    
+}
+
+/* md  */
+@media (min-width: 768px) and (max-width: 992px) {  
+    /* header */
+    .logo h2 {
+    font-size: 20px;
+    }
+    .menu ul {
+        font-size: 12px;
+    }
+    .donate-btn button {
+    font-size: 15.73px;
+    }
+    /* banner  */
+    .banner-text {
+    padding-top: 10%;
+    }
+    .banner-text h1 {
+    font-size: 40.7px;
+    }
+    .banner-img img {
+    width: 100%;
+    height: 465px;
+    }
+    .banner-text p {
+    font-size: 14px;
+    margin-right: 5%;
+    }
+    .education-img img {
+    border-radius: 8px;
+    width: 100%;
+    height: 150px;
+    }
+    .education-content h4 {
+    font-size: 20.49px;
+    }
+    .education-content{
+        margin: 0 0 0 12px !important;
+    }
+    .education-content p{
+        margin-right: 0;
+        font-size: 12px;
+    }
+    .chat img {
+        width: 22px;
+        height: 25px;
+    }
+    .chat-img {
+    height: 44px;
+    width: 37px;
+    }
+    .chat {
+    height: 12%;
+    }
+    .chat h4 {
+    font-size: 20px;
+    }
+
+    /* opportunity  */
+    .opportunity-content h6 {
+    font-size: 18.68px;
+    width: 90%;
+    }
+    .opportunity-content p {
+    font-size: 13px;
+    }
+    .opportunity {
+    height: 350px;
+    display: flex;
+    }
+    .opportunity-content-img img {
+        height: 55px;
+        width: 55px;
+    }
+    .opportunity-content-img {
+    height: 80px;
+    width: 80px;
+    }
+    .arrow a {
+    padding: 6px;
+    }
+    /* about  */
+    .about-img1 img {
+    height: 136px;
+    }
+    .about-img2 img {
+    height: 136px;
+    }
+    .about-img3 img {
+    height: 136px;
+    }
+    .about-us {
+    padding: 50px 0;
+    }
+    .scholarship {
+    padding: 80px 0;
+    }
+    .about-us-content h3 {
+    font-size: 50.07px;
+    }
+    .about-us p {
+    font-size: 14px;
+    }
+    .about-us-content h4:before {
+    height: 55px;
+    bottom: 15%;
+    }
+    .about-us-content h4 {
+    font-size: 30px;
+    padding: 20px 0;
+    }
+    .about-us-btn{
+        margin-top: 10px !important;
+    }
+    .about-us-btn a {
+    font-size: 14px;
+    }
+    /* offer  */
+    .offers h2 {
+    font-size: 30.57px;
+    width: 108%;
+    }
+    .card-title {
+    font-size: 20.66px;
+    }
+    .card-text {
+    margin-left: 20%;
+    }
+    .card img {
+    width: 40%;
+    height: 300px;
+    margin-top: 40px;
+    }
+     .card2 img {
+    height: 300px;
+    }
+    .arrow2 img {
+    height: 70px;
+    width: 70px;
+    }
+    .card-title2 {
+    font-size: 20.66px;
+    }
+    /* suuport  */
+    .support-content h2 {
+    font-size: 45.63px;
+    width: 88%;
+    }
+    .support-content p {
+    font-size: 12px;
+    width: 107%;
+    }
+    .support-content .support-img {
+    width: 47%;
+    }
+    .content {
+    margin-top: 0 !important;
+    }
+    .donate-btn a {
+    padding: 5px 40px;
+    font-size: 18px;
+    }
+    .support-content {
+    height: 335px;
+    padding: 20px 0 0 20px
+    }
+    .sliderticks span {
+    line-height: 20px;
+    }
+    /* volunteer  */
+    .organization {
+    padding: 0 0 30px 0;
+    }
+    .yesterday-btn a {
+    padding: 10px 40px;
+    font-size: 15px;
+    }
+    .yesterday-content h3 {
+    font-size: 22.75px;
+    padding: 15px 0 10px 0;
+    margin-bottom: 0;
+    }
+    .yesterday-content p {
+    font-size: 12px;
+    }
+    
+    .volunteer-content p {
+    font-size: 12.56px;
+    width: 100%;
+    padding: 10px 0;
+    }
+    .volunteer-content .volunteer-img >img {
+    height: 414px;
+    }
+    .volunteer-content {
+    padding: 40px 0 0 40px;
+    height: 340px;
+    }
+    .volunteer-content h2 {
+    font-size: 40.63px;
+    width: 100%;
+    }
+    /* event  */
+    .event-image {
+    height: 165px;
+    }
+    .event-content2 h3 {
+    font-size: 17.23px;
+    width: 85%;
+    }
+    .event-content2 p {
+    font-size: 14px;
+    padding: 6px 0 0 0;
+    width: 90%;
+    }
+    .event-content span {
+    padding: 3px;
+    font-size: 10px;
+    }
+    .event-content h4 {
+    padding: 4px 0;
+    font-size: 10px;
+    }
+    .event-content p {
+    font-size: 9px;
+    }
+    .event-content img {
+    height: 77px;
+    }
+    .sign-btn a {
+    padding: 5px 45px;
+    font-size: 16px;
+    }
+    .events {
+    margin-bottom: 0;
+    }
+    /* client  */
+    .client-view-box:hover {
+    padding: 20px;
+    }
+    .client-view-box {
+    padding: 20px;
+    }
+    .views h2 {
+    font-size: 50.07px;
+    }
+    .comments p {
+    font-size: 12.39px;
+    margin-bottom: 5px;
+    }
+    .comments h5 {
+    font-size: 15.68px;
+    }
+    .client-img img {
+    width: 90px;
+    height: 100px;
+    margin-right: 5px;
+    margin-top: 5px;
+    }
+    .client-img2 img {
+    width: 90px;
+    height: 100px;
+    margin-right: 5px;
+    margin-top: 5px;
+    }
+    /* contact  */
+    .hunt-col {
+    padding-top: 0 !important;
+    }
+    .hunt-col h3{
+    font-size: 39.23px;
+    }
+    .hunt-form h3 {
+    font-size: 37.19px;
+    width: 98%;
+    }
+    .hunt-col p {
+    font-size: 13px;
+    padding: 15px 0;
+    }
+    .social-links i {
+    padding: 10px 20px;
+    font-size: 15px;
+    }
+    button.sent-btn {
+    width: 178px;
+    height: 50px;
+    }
+    /* footer  */
+    .footer-bottom p{
+        margin-bottom: 0;
+    }
+    /* banner2  */
+    .banner2 {
+    height: 37vh;
+    margin-bottom: 40px;
+    }
+    
+}
+
+/* xl  */
+@media (min-width: 992px) and (max-width: 1200px){
+    /* header  */
+    .logo h2 {
+    font-size: 29px;
+    }
+    .donate-btn button {
+    font-size: 25.73px;
+    }
+    /* banner  */
+    .banner-text h1 {
+    text-transform: uppercase;
+    font-size: 56.7px;
+    font-family: "oswald", sans-serif;
+    }
+    .education-img img {
+    width: 100%;
+    }
+    .education-content p {
+    margin-right: 0%;
+    }
+    .education-content{
+        margin-top: 10px !important;
+    }
+    
+    .banner-img img {
+        width: 100%;
+        height: 663px;
+        padding-top: 42%;
+    }
+    .chat {
+    height: 11%;
+    width: 21%;
+    }
+    .chat-img img {
+        width: 34px;
+        height: 35px;
+        padding-top: 0;
+    }
+    
+    .chat-img {
+    background-color: #307b74;
+    height: 55px;
+    width: 55px;
+    }
+    .chat h4 {
+    font-size: 23px;
+    }
+    
+    /* opportunity  */
+    .opportunity-content h6 {
+    font-size: 18.68px;
+    width: 90%;
+    }
+    .opportunity-content p {
+    font-size: 13px;
+    }
+    .opportunity {
+    height: 350px;
+    }
+    .opportunity-content-img img {
+        height: 55px;
+        width: 55px;
+    }
+    .opportunity-content-img {
+    height: 80px;
+    width: 80px;
+    }
+    .arrow a {
+    padding: 6px;
+    }
+    /* about  */
+    .about-img1 img {
+    height: 136px;
+    }
+    .about-img2 img {
+    height: 136px;
+    }
+    .about-img3 img {
+    height: 136px;
+    }
+    .about-us {
+    padding: 50px 0;
+    }
+    .scholarship {
+    padding: 80px 0;
+    }
+    .about-us-content h3 {
+    font-size: 50.07px;
+    }
+    .about-us p {
+    font-size: 14px;
+    }
+    .about-us-content h4:before {
+    height: 55px;
+    bottom: 15%;
+    }
+    .about-us-content h4 {
+    font-size: 30px;
+    padding: 20px 0;
+    }
+    .about-us-btn{
+        margin-top: 10px !important;
+    }
+    .about-us-btn a {
+    font-size: 14px;
+    }
+    /* offer  */
+    .offers h2 {
+    font-size: 30.57px;
+    width: 88%;
+    }
+    .card-title {
+    font-size: 29.66px;
+    }
+    .card-text {
+    margin-left: 20%;
+    }
+    .card img {
+    width: 40%;
+    height: 300px;
+    margin-top: 40px;
+    }
+     .card2 img {
+    height: 300px;
+    }
+    .arrow2 img {
+    height: 70px;
+    width: 70px;
+    }
+    .card-title2 {
+    font-size: 29.66px;
+    }
+    /* support  */
+    .support-content h2 {
+        font-size: 45.63px;
+        width: 78%;
+    }
+    .support-content p {
+    font-size: 12px;
+    width: 93%;
+    }
+    .support-content .support-img {
+    width: 40%;
+    }
+    .content {
+    margin-top: 0 !important;
+    }
+    .donate-btn a {
+    padding: 5px 40px;
+    font-size: 18px;
+    }
+    .support-content {
+    height: 335px;
+    padding: 20px 0 0 20px
+    }
+    .sliderticks span {
+    line-height: 20px;
+    }
+    /* organization  */
+    .organization {
+        padding: 20px 0 50px 0;
+    }
+    .yesterday-btn a {
+    padding: 10px 40px;
+    font-size: 20px;
+    margin-bottom: 10px;
+
+    }
+    .yesterday-content h3 {
+    font-size: 29.75px;
+    padding: 20px 0 10px 0;
+    margin-bottom: 0;
+    }
+    .yesterday-content p {
+    font-size: 16px;
+    }
+    /* event  */
+    .event-image {
+    height: 165px;
+    }
+    .event-content2 h3 {
+        font-size: 22.23px;
+        width: 69%;
+    }
+    .event-content2 p {
+    font-size: 15px;
+    padding: 6px 0 0 0;
+    width: 90%;
+    }
+    .event-content span {
+    font-size: 11px;
+    }
+    .event-content h4 {
+    padding: 5px 0 0 0;
+    font-size: 11px;
+    }
+    .event-content p {
+    font-size: 14px;
+    }
+    .event-content img {
+    height: 77px;
+    }
+    .sign-btn a {
+    padding: 5px 45px;
+    font-size: 16px;
+    }
+    .events {
+    margin-bottom: 0;
+    }
+    /* volunteer  */
+    .volunteer-content h2 {
+    font-size: 48.63px;
+    width: 100%;
+    }
+    .volunteer-content p {
+        font-size: 14.56px;
+        width: 100%;
+        padding: 20px 0;
+    }
+    .volunteer-content .volunteer-img >img {
+    height: 414px;
+    }
+    .volunteer-content {
+    padding: 10px 0 0 40px;
+    height: 340px;
+    }
+    /* client  */
+    .views h2 {
+    font-size: 50.07px;
+    }
+    .comments p {
+    font-size: 12.39px;
+    margin-bottom: 5px;
+    }
+    .comments h5 {
+    font-size: 15.68px;
+    }
+    .client-img img {
+    width: 90px;
+    height: 100px;
+    margin-right: 5px;
+    margin-top: 5px;
+    }
+    .client-img2 img {
+    width: 90px;
+    height: 100px;
+    margin-right: 5px;
+    margin-top: 5px;
+    }
+    /* contact  */
+    .hunt-col {
+    padding-top: 0 !important;
+    }
+    .hunt-col h3{
+    font-size: 39.23px;
+    }
+    .hunt-form h3 {
+        font-size: 37.19px;
+        width: 85%;
+    }
+    .hunt-col p {
+    font-size: 13px;
+    padding: 15px 0;
+    }
+    .social-links i {
+    padding: 10px 20px;
+    font-size: 15px;
+    }
+    button.sent-btn {
+    width: 178px;
+    height: 50px;
+    }
+    /* footer  */
+    .footer-bottom p{
+        margin-bottom: 0;
+    }
+    /* banner2  */
+    .banner2 {
+    height: 37vh;
+    }
+    /* resourse  */
+    .resourse-content p {
+    font-size: 20.71px;
+    }
+}
+
+/* xxl  */
+@media (min-width: 1200px) and (max-width: 1400px){
+    /* banner  */
+    .banner-text h1 {
+    font-size: 66.7px;
+    }
+    .chat {
+    width: 19%;
+    right: -7px;
+    }
+    /* opportunity  */
+     .opportunity-content:hover {
+    height: 400px;
+    }
+    /* support  */
+    .support-content h2 {
+    font-size: 66.63px;
+    }
+    .support-content {
+    padding: 30px 0 0 40px;
+    height: 475px;
+    }
+    /* .organization */
+    .yesterday-content h3 {
+    padding: 25px 0 20px 0;
+    margin-bottom: 0;
+    }
+    .yesterday-content p {
+    margin-bottom: 0;
+    }
+    /* event  */
+    .event-content2 h3 {
+    width: 85%;
+    }
+    .event-content h4 {
+        padding: 10px 0 5px;
+        font-size: 15px;
+    }
+    /* volunteer  */
+    .volunteer-content h2 {
+    width: 100%;
+    }
+    /* client  */
+    .client-img2 img {
+    width: 140px;
+    height: 135px;
+    }
+    .client-img img{
+    width: 140px;
+    height: 135px;
+    }
+    .comments p {
+    font-size: 15.39px;
+    }
+    .comments h5 {
+    font-size: 19.68px;
+    }
+    /* contact  */
+    .hunt-form h3 {
+    width: 94%;
+    }
+}
